@@ -1,0 +1,17 @@
+﻿target/
+build/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+node_modules/
+dist/
+logs/
+*.log
+.DS_Store
